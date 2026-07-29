@@ -1,1 +1,1 @@
-# TB-CXRS-Screening-Course
+# TB-CXR-Screening-Course
